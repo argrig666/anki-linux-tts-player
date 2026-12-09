@@ -74,6 +74,8 @@ Make sure `mpv` is installed on your Linux distribution:
 2. In Anki, go to **Tools** → **Add-ons** → **Install from file...**
 3. Select `linux_tts_player.ankiaddon` and restart Anki.
 
+> **Migrating from AnkiWeb (`704375187`)?** Remove the AnkiWeb-installed copy first (via **Tools → Add-ons → Delete**, or remove `addons21/704375187`) before installing `linux_tts_player.ankiaddon` or cloning manually into `addons21/linux_tts_player`, so you don't end up with duplicate installations.
+
 ### Option B: Install via Git / Manual Clone
 
 1. Open a terminal and navigate to your Anki add-ons directory:
